@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autism Brain Explorer | Neuroscience & AI</title>
+    <meta name="description" content="Mapping the autistic brain through computational neuroscience and artificial intelligence.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-grid"></div>
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon"></div>
+                AutismResearch.ai
+            </a>
+            <div class="nav-links">
+                <a href="#knowledge-graph">Knowledge Graph</a>
+                <a href="#data-sources">Data Sources</a>
+                <a href="#connectivity">Connectivity Map</a>
+                <a href="#vision">The Vision</a>
+            </div>
+            <a href="#knowledge-graph" class="btn btn-primary">Try MVP</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge">Computational Neuroscience + AI</div>
+            <h1>Simulating the <br><span class="text-gradient">Autistic Brain</span></h1>
+            <p>We build models that capture how brain connectivity differs in autism, bridging the gap between neuroscience and artificial neural networks.</p>
+            <div class="hero-actions">
+                <a href="#knowledge-graph" class="btn btn-primary">Explore Knowledge Graph</a>
+                <a href="#vision" class="btn btn-secondary">Read The Vision</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <canvas id="hero-canvas"></canvas>
+            <div class="glass-panel stats-panel">
+                <div class="stat-row">
+                    <span>Local Connectivity</span>
+                    <span class="text-neon-blue">↑ Hyper</span>
+                </div>
+                <div class="stat-row">
+                    <span>Long-range</span>
+                    <span class="text-neon-purple">↓ Hypo</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="knowledge-graph" class="section">
+        <div class="section-header">
+            <h2>Brain Difference Explorer</h2>
+            <p>Our 2-Hour MVP mapping research findings into an interactive graph. Select a region to see AI-extracted insights.</p>
+        </div>
+        
+        <div class="kg-container glass-panel">
+            <div class="kg-sidebar">
+                <h3>Brain Regions</h3>
+                <ul class="region-list" id="region-list">
+                    <li class="active" data-region="amygdala">Amygdala</li>
+                    <li data-region="pfc">Prefrontal Cortex</li>
+                    <li data-region="temporal">Temporal Lobe</li>
+                    <li data-region="cerebellum">Cerebellum</li>
+                </ul>
+            </div>
+            <div class="kg-main" id="kg-content">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <section id="data-sources" class="section">
+        <div class="section-header">
+            <h2>Open Data Infrastructure</h2>
+            <p>Powering our computational models with the world's leading open neuroscience datasets.</p>
+        </div>
+        
+        <div class="grid-3">
+            <div class="data-card glass-panel">
+                <div class="card-icon">🧠</div>
+                <h3>ABIDE Dataset</h3>
+                <p>The Autism Brain Imaging Data Exchange. Contains fMRI scans and connectivity matrices comparing autistic vs neurotypical subjects.</p>
+            </div>
+            <div class="data-card glass-panel">
+                <div class="card-icon">📊</div>
+                <h3>OpenNeuro</h3>
+                <p>A free and open platform for analyzing and sharing neuroimaging data, including MRI, EEG, and fMRI.</p>
+            </div>
+            <div class="data-card glass-panel">
+                <div class="card-icon">📚</div>
+                <h3>PubMed Integration</h3>
+                <p>Automated ingestion pipeline extracting scientific findings, genes (SHANK3, NRXN1), and behavioral links.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="connectivity" class="section">
+        <div class="section-header">
+            <h2>Graphing Connectivity Differences</h2>
+            <p>Computing the delta matrix: ΔConnectivity = ASD_matrix - Typical_matrix.</p>
+        </div>
+
+        <div class="matrix-container glass-panel">
+            <div class="matrix-viz">
+                <div class="matrix-header">Typical Brain Model</div>
+                <div class="matrix-grid typical">
+                    <!-- JS Grid -->
+                </div>
+                <div class="matrix-note">Strong long-range connectivity</div>
+            </div>
+            
+            <div class="matrix-operator">−</div>
+            
+            <div class="matrix-viz">
+                <div class="matrix-header">Autistic Brain Model</div>
+                <div class="matrix-grid autistic">
+                    <!-- JS Grid -->
+                </div>
+                <div class="matrix-note">Increased local, reduced long-range</div>
+            </div>
+
+            <div class="matrix-operator">=</div>
+
+            <div class="matrix-viz highlight">
+                <div class="matrix-header text-gradient">Δ Difference Map</div>
+                <div class="matrix-grid delta">
+                    <!-- JS Grid -->
+                </div>
+                <div class="matrix-note">Training target for our AI</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vision" class="section text-center">
+        <div class="vision-content">
+            <div class="badge badge-purple">Long-term Vision</div>
+            <h2>Graph Neural Networks Mimicking Autism</h2>
+            <p class="lead">Instead of a standard ANN (Input → Dense → Output), we encode biological reality into the architecture.</p>
+            
+            <div class="ann-diagram">
+                <div class="ann-layer">
+                    <span class="layer-title">Input</span>
+                    <div class="nodes"><div class="node"></div><div class="node"></div><div class="node"></div></div>
+                </div>
+                <div class="ann-arrow">→</div>
+                <div class="ann-layer modified">
+                    <span class="layer-title">Local Dense Layer</span>
+                    <span class="layer-subtitle">Stronger/Hyper connected</span>
+                    <div class="nodes"><div class="node"></div><div class="node"></div></div>
+                </div>
+                <div class="ann-arrow">→</div>
+                <div class="ann-layer modified-hypo">
+                    <span class="layer-title">Global Layer</span>
+                    <span class="layer-subtitle">Weaker/Hypo connected</span>
+                    <div class="nodes"><div class="node"></div><div class="node"></div><div class="node"></div><div class="node"></div></div>
+                </div>
+                <div class="ann-arrow">→</div>
+                <div class="ann-layer">
+                    <span class="layer-title">Output</span>
+                    <div class="nodes"><div class="node"></div><div class="node"></div></div>
+                </div>
+            </div>
+
+            <p style="margin-top: 2rem; color: #a0a0a0; max-width: 600px; margin-inline: auto;">
+                By aggregating neuroscience research into a knowledge graph, we build accurate connectivity models that train AI to simulate autistic cognition natively.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">AutismResearch.ai</div>
+            <p>© 2026 Computational Neuroscience Team.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
