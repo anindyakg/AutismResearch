@@ -25,16 +25,16 @@ export default function Navbar() {
                     <a href="#vision">The Vision</a>
                 </div>
 
-                <div className="flex items-center gap-4">
+                <div className="navbar-actions">
                     <a href="#knowledge-graph" className="btn btn-primary try-mvp-btn">Try MVP</a>
                     
                     {/* Hamburger Icon */}
                     <button 
-                        className="hamburger-btn text-white p-2"
+                        className="hamburger-btn"
                         onClick={toggleMenu}
                         aria-label="Toggle mobile menu"
                     >
-                        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <svg className="hamburger-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                             {isMobileMenuOpen ? (
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                             ) : (
@@ -47,12 +47,12 @@ export default function Navbar() {
 
             {/* Mobile Menu Dropdown */}
             {isMobileMenuOpen && (
-                <div className="absolute top-[70px] left-0 right-0 bg-[#0a0a0c] border-b border-[rgba(255,255,255,0.08)] px-4 py-4 flex flex-col gap-4 shadow-xl z-50">
-                    <a href="#knowledge-graph" className="text-[#a0a0a0] hover:text-white" onClick={toggleMenu}>Knowledge Graph</a>
-                    <a href="#data-sources" className="text-[#a0a0a0] hover:text-white" onClick={toggleMenu}>Data Sources</a>
-                    <a href="#connectivity" className="text-[#a0a0a0] hover:text-white" onClick={toggleMenu}>Connectivity Map</a>
-                    <a href="#vision" className="text-[#a0a0a0] hover:text-white" onClick={toggleMenu}>The Vision</a>
-                    <a href="#knowledge-graph" className="btn btn-primary mt-2 text-center" onClick={toggleMenu}>Try MVP</a>
+                <div className="mobile-menu-dropdown">
+                    <a href="#knowledge-graph" onClick={toggleMenu}>Knowledge Graph</a>
+                    <a href="#data-sources" onClick={toggleMenu}>Data Sources</a>
+                    <a href="#connectivity" onClick={toggleMenu}>Connectivity Map</a>
+                    <a href="#vision" onClick={toggleMenu}>The Vision</a>
+                    <a href="#knowledge-graph" className="btn btn-primary try-mvp-mobile-btn" onClick={toggleMenu}>Try MVP</a>
                 </div>
             )}
         </nav>

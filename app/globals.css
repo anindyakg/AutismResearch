@@ -215,6 +215,51 @@ p {
 }
 .navbar .hamburger-btn {
     display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+.hamburger-icon {
+    width: 28px;
+    height: 28px;
+    color: var(--text-main);
+}
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Mobile Menu Dropdown */
+.mobile-menu-dropdown {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background-color: var(--bg-color-alt);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    z-index: 50;
+}
+.mobile-menu-dropdown a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+.mobile-menu-dropdown a:hover,
+.mobile-menu-dropdown a:active {
+    color: var(--text-main);
+}
+.try-mvp-mobile-btn {
+    margin-top: 1rem;
+    width: 100%;
 }
 
 /* Layout */
