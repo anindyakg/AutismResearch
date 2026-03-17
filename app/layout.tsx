@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
+import Navbar from '@/components/Navbar'
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -21,21 +22,7 @@ export default function RootLayout({
         <div className="glow-blob blob-1"></div>
         <div className="glow-blob blob-2"></div>
         
-        <nav className="navbar">
-            <div className="nav-container">
-                <a href="#" className="logo">
-                    <div className="logo-icon"></div>
-                    AutismResearch.ai
-                </a>
-                <div className="nav-links">
-                    <a href="#knowledge-graph">Knowledge Graph</a>
-                    <a href="#data-sources">Data Sources</a>
-                    <a href="#connectivity">Connectivity Map</a>
-                    <a href="#vision">The Vision</a>
-                </div>
-                <a href="#knowledge-graph" className="btn btn-primary">Try MVP</a>
-            </div>
-        </nav>
+        <Navbar />
         
         <main>
           {children}
