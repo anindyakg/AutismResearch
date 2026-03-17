@@ -210,6 +210,12 @@ p {
 .nav-links a:hover {
     color: var(--text-main);
 }
+.navbar .try-mvp-btn {
+    display: inline-flex;
+}
+.navbar .hamburger-btn {
+    display: none;
+}
 
 /* Layout */
 .section {
@@ -530,6 +536,8 @@ footer {
 
 @media (max-width: 900px) {
     .nav-links { display: none; }
+    .navbar .try-mvp-btn { display: none !important; }
+    .navbar .hamburger-btn { display: block; }
     .hero { flex-direction: column; padding-top: 120px; text-align: center; gap: 2rem;}
     .hero-actions { justify-content: center; flex-wrap: wrap; }
     h1 { font-size: 3rem; }

@@ -26,11 +26,11 @@ export default function Navbar() {
                 </div>
 
                 <div className="flex items-center gap-4">
-                    <a href="#knowledge-graph" className="btn btn-primary hidden md:inline-flex">Try MVP</a>
+                    <a href="#knowledge-graph" className="btn btn-primary try-mvp-btn">Try MVP</a>
                     
                     {/* Hamburger Icon */}
                     <button 
-                        className="md:hidden text-white p-2"
+                        className="hamburger-btn text-white p-2"
                         onClick={toggleMenu}
                         aria-label="Toggle mobile menu"
                     >
@@ -47,7 +47,7 @@ export default function Navbar() {
 
             {/* Mobile Menu Dropdown */}
             {isMobileMenuOpen && (
-                <div className="md:hidden absolute top-[70px] left-0 right-0 bg-[#0a0a0c] border-b border-[rgba(255,255,255,0.08)] px-4 py-4 flex flex-col gap-4 shadow-xl z-50">
+                <div className="absolute top-[70px] left-0 right-0 bg-[#0a0a0c] border-b border-[rgba(255,255,255,0.08)] px-4 py-4 flex flex-col gap-4 shadow-xl z-50">
                     <a href="#knowledge-graph" className="text-[#a0a0a0] hover:text-white" onClick={toggleMenu}>Knowledge Graph</a>
                     <a href="#data-sources" className="text-[#a0a0a0] hover:text-white" onClick={toggleMenu}>Data Sources</a>
                     <a href="#connectivity" className="text-[#a0a0a0] hover:text-white" onClick={toggleMenu}>Connectivity Map</a>
