@@ -4,7 +4,6 @@ import { useState } from 'react';
 
 export default function Navbar() {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-    const [showEmail, setShowEmail] = useState(false);
 
     const toggleMenu = () => {
         setIsMobileMenuOpen(!isMobileMenuOpen);
@@ -24,16 +23,7 @@ export default function Navbar() {
                     <a href="#data-sources">Data Sources</a>
                     <a href="#connectivity">Connectivity Map</a>
                     <a href="#vision">The Vision</a>
-                    <a 
-                        href="mailto:contact@autismresearch.ai" 
-                        onClick={(e) => { 
-                            e.preventDefault(); 
-                            setShowEmail(true); 
-                            window.location.href = "mailto:contact@autismresearch.ai"; 
-                        }}
-                    >
-                        {showEmail ? 'contact@autismresearch.ai' : 'Contact'}
-                    </a>
+                    <a href="#contact">Contact</a>
                 </div>
 
                 <div className="navbar-actions">
@@ -63,16 +53,7 @@ export default function Navbar() {
                     <a href="#data-sources" onClick={toggleMenu}>Data Sources</a>
                     <a href="#connectivity" onClick={toggleMenu}>Connectivity Map</a>
                     <a href="#vision" onClick={toggleMenu}>The Vision</a>
-                    <a 
-                        href="mailto:contact@autismresearch.ai" 
-                        onClick={(e) => { 
-                            e.preventDefault(); 
-                            setShowEmail(true); 
-                            window.location.href = "mailto:contact@autismresearch.ai"; 
-                        }}
-                    >
-                        {showEmail ? 'contact@autismresearch.ai' : 'Contact'}
-                    </a>
+                    <a href="#contact" onClick={toggleMenu}>Contact</a>
                     <a href="#knowledge-graph" className="btn btn-primary try-mvp-mobile-btn" onClick={toggleMenu}>Try MVP</a>
                 </div>
             )}
