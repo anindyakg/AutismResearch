@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/Navbar'
+import PoweredByBadge from '@/components/PoweredByBadge'
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -40,6 +41,7 @@ export default function RootLayout({
                 <p>© 2026 Computational Neuroscience Team.</p>
             </div>
         </footer>
+        <PoweredByBadge />
       </body>
     </html>
   )

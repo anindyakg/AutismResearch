@@ -579,6 +579,47 @@ footer {
     font-size: 1.2rem;
 }
 
+/* Powered By Badge */
+.powered-by-badge {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(15, 15, 15, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 100px;
+    padding: 8px 20px 8px 8px;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 24px rgba(176, 92, 248, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.powered-by-badge:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 32px rgba(176, 92, 248, 0.3);
+}
+.badge-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #b05cf8, #00e5ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.badge-text {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+.badge-brand {
+    color: #ff5cf8; /* A specifically brighter pink/purple to match the screenshot */
+    font-weight: 700;
+}
+
 @media (max-width: 900px) {
     .nav-links { display: none; }
     .navbar .try-mvp-btn { display: none !important; }
