@@ -54,7 +54,7 @@ export default function VisionSection() {
                 </div>
 
                 <p style={{marginTop: '2rem', color: '#a0a0a0', maxWidth: '600px', marginInline: 'auto'}}>
-                    By aggregating neuroscience research into a knowledge graph, we build accurate connectivity models that train AI to simulate autistic cognition natively.
+                    By aggregating neuroscience research into a knowledge graph, we build accurate connectivity models that train AI to simulate autistic cognition natively. <strong style={{color: '#f0f0f0'}}>In the future, this same graph-based framework could be extended to model other neurological conditions, such as Alzheimer's and Parkinson's disease.</strong>
                 </p>
             </div>
         </section>

@@ -5,6 +5,7 @@ import { useState } from 'react';
 const knowledgeGraphData: Record<string, any> = {
     amygdala: {
         title: "Amygdala",
+        image: "/amygdala.png",
         finding: "Autistic individuals often show altered connectivity between the amygdala and prefrontal cortex, heavily affecting social-emotional processing, gaze aversion, and threat evaluation.",
         genes: "SHANK3, NRXN1",
         behaviors: "Social communication, Anxiety, Sensory processing",
@@ -13,6 +14,7 @@ const knowledgeGraphData: Record<string, any> = {
     },
     pfc: {
         title: "Prefrontal Cortex (PFC)",
+        image: "/pfc.png",
         finding: "Evidence points to early overgrowth in the medial Prefrontal Cortex, followed by hypoconnectivity with temporal and limbic regions. Explains differences in executive functioning.",
         genes: "CNTNAP2, CHD8",
         behaviors: "Executive function, Cognitive flexibility",
@@ -21,6 +23,7 @@ const knowledgeGraphData: Record<string, any> = {
     },
     temporal: {
         title: "Temporal Lobe",
+        image: "/temporal.png",
         finding: "Reduced specialization in the superior temporal sulcus (STS) correlates with variations in processing biological motion and voice recognition.",
         genes: "MET, SHANK3",
         behaviors: "Language delay, Face processing",
@@ -29,6 +32,7 @@ const knowledgeGraphData: Record<string, any> = {
     },
     cerebellum: {
         title: "Cerebellum",
+        image: "/cerebellum.png",
         finding: "Purkinje cell reductions in the cerebellum are among the most consistent pathological findings. This affects not just motor control, but complex cognitive timing and predictive coding.",
         genes: "PTEN, TSC1/2",
         behaviors: "Motor coordination, Repetitive behaviors",
@@ -73,6 +77,11 @@ export default function KnowledgeGraph() {
                 
                 {/* Main Content Area */}
                 <div className="kg-main" id="kg-content">
+                    {data.image && (
+                        <div style={{ marginBottom: '2rem', borderRadius: '12px', overflow: 'hidden', border: '1px solid var(--border-color)', boxShadow: '0 10px 30px rgba(0,0,0,0.5)', background: 'var(--bg-color-alt)' }}>
+                            <img src={data.image} alt={data.title} style={{ width: '100%', height: '300px', objectFit: 'cover', display: 'block' }} />
+                        </div>
+                    )}
                     <h3 className="kg-node-title">
                         {data.title}
                     </h3>

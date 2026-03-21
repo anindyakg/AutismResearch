@@ -63,12 +63,13 @@ export default function HeroSection() {
                 ctx.fillStyle = this.isHub ? '#00e5ff' : '#8A2BE2';
                 ctx.fill();
                 
-                if (this.isHub) {
-                    ctx.shadowBlur = 10;
-                    ctx.shadowColor = '#00e5ff';
-                } else {
-                    ctx.shadowBlur = 0;
-                }
+                // Performance optimization: shadowBlur causes severe lag in requestAnimationFrame loops
+                // if (this.isHub) {
+                //     ctx.shadowBlur = 10;
+                //     ctx.shadowColor = '#00e5ff';
+                // } else {
+                //     ctx.shadowBlur = 0;
+                // }
             }
         }
 
